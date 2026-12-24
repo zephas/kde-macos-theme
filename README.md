@@ -22,30 +22,12 @@ Configuração pessoal do KDE Plasma com visual macOS (base **WhiteSur-dark** + 
 
 Os caminhos absolutos do seu `$HOME` são convertidos para `@HOME@` no repositório e restaurados no `apply`, para funcionar em qualquer usuário/máquina.
 
-## Como usar
+## Como usar este tema (qualquer pessoa)
+
+O repositório é público: https://github.com/zephas/kde-macos-theme
 
 ```bash
-cd ~/Projetos/kde-macos-theme
-
-# 1. Exportar a configuração atual do KDE para dotfiles/
-./theme.sh export
-
-# 2. Conferir o que mudou
-./theme.sh status
-
-# 3. Publicar no GitHub (uma das três opções)
-./theme.sh publish --repo SEU-USUARIO/kde-macos-theme
-GITHUB_TOKEN="seu_pat" ./theme.sh publish --create kde-macos-theme --public
-./theme.sh publish --create kde-macos-theme        # via 'gh' (privado)
-```
-
-`--create` usa o GitHub CLI (`gh`) se instalado, ou `GITHUB_TOKEN` (Personal Access Token com permissão `repo`) via API — nesse caso o token não fica salvo no `.git/config`.
-Se não passar `--repo` nem `--create`, o `publish` faz o commit e mostra o comando `git remote add` / `git push` para você rodar depois de criar o repositório em https://github.com/new. Também aceita `GITHUB_REPO=owner/nome`.
-
-### Em outra máquina (restaurar)
-
-```bash
-git clone https://github.com/SEU-USUARIO/kde-macos-theme.git
+git clone https://github.com/zephas/kde-macos-theme.git
 cd kde-macos-theme
 ./theme.sh deps        # instala WhiteSur (KDE, GTK, ícones, cursores)
 ./theme.sh apply --dry-run
@@ -53,6 +35,33 @@ cd kde-macos-theme
 ```
 
 Depois saia e entre na sessão do KDE (ou reinicie o `plasmashell`) para aplicar tudo.
+
+## Como publicar/modificar a sua própria versão
+
+Faça um **fork** deste repositório (ou clone com o remote apontando para a sua conta) e então:
+
+```bash
+cd kde-macos-theme
+
+# 1. Exportar a configuração atual do KDE para dotfiles/
+./theme.sh export
+
+# 2. Conferir o que mudou
+./theme.sh status
+
+# 3. Commit + push para o remote 'origin' (o seu fork)
+./theme.sh publish
+```
+
+Se ainda não tem repositório na sua conta, o `--create` cria um repo **público** automaticamente no login autenticado, usando `gh` ou `GITHUB_TOKEN` (Personal Access Token com permissão `repo`), sem salvar o token no `.git/config`:
+
+```bash
+GITHUB_TOKEN="..." ./theme.sh publish --create kde-macos-theme --public
+# ou, com o GitHub CLI instalado:
+./theme.sh publish --create kde-macos-theme --public
+```
+
+Para apontar para um repositório já existente na sua conta: `./theme.sh publish --repo zephas/kde-macos-theme` (troque `zephas` pelo seu login). Sem `--repo`/`--create`, o script faz o commit e mostra o comando `git remote add` + `git push`. Também aceita `GITHUB_REPO=owner/nome`.
 
 ## Dependências externas
 

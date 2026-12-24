@@ -50,8 +50,8 @@ Exemplos:
   ./theme.sh export
   ./theme.sh status
   ./theme.sh apply --dry-run
-  ./theme.sh publish --repo seu-usuario/kde-macos-theme
-  ./theme.sh publish --create kde-macos-theme
+  ./theme.sh publish --repo zephas/kde-macos-theme
+  GITHUB_TOKEN="..." ./theme.sh publish --create kde-macos-theme --public
   ./theme.sh deps
 EOF
 }
@@ -279,11 +279,11 @@ git_commit_and_push() {
 
 Crie um repositório em https://github.com/new e depois rode:
 
-  git remote add origin https://github.com/SEU-USUARIO/kde-macos-theme.git
+  git remote add origin https://github.com/zephas/kde-macos-theme.git
   git push -u origin $branch
 
-Ou use: ./theme.sh publish --repo SEU-USUARIO/kde-macos-theme
-        ./theme.sh publish --create kde-macos-theme   (com 'gh' instalado)
+Ou use: ./theme.sh publish --repo zephas/kde-macos-theme
+        GITHUB_TOKEN="..." ./theme.sh publish --create kde-macos-theme --public
 EOF
     exit 1
   fi
