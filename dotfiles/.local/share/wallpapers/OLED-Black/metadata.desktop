@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=OLED Black
+Comment=Pure black OLED wallpaper
+X-KDE-PluginInfo-Name=OLED-Black
+X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-Author=OpenCode
+X-Plasma-API=5.0
+
+[Wallpaper]
+defaultWallpaperTheme=OLED-Black
+defaultFileSuffix=.png
+defaultWidth=3840
+defaultHeight=2160

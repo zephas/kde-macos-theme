@@ -1,0 +1,35 @@
+# Arquivos leves e pessoais da configuração macOS do KDE.
+# Caminhos relativos ao $HOME. Linhas iniciadas por # são ignoradas.
+
+# Look & Feel, cores, fontes, decoração e janelas
+.config/kdeglobals
+.config/kwinrc
+.config/plasmashellrc
+.config/plasmarc
+.config/ksplashrc
+.config/kdedefaults
+
+# Kvantum (tema + seus ajustes OLED)
+.config/Kvantum/kvantum.kvconfig
+.config/Kvantum/WhiteSur/WhiteSurDark.kvconfig
+
+# GTK / libadwaita (overrides OLED + cores)
+.gtkrc-2.0
+.config/gtk-3.0/settings.ini
+.config/gtk-3.0/gtk.css
+.config/gtk-3.0/colors.css
+.config/gtk-4.0/settings.ini
+.config/gtk-4.0/gtk.css
+.config/gtk-4.0/colors.css
+.config/xsettingsd/xsettingsd.conf
+
+# Cores customizadas, dock/painéis e papel de parede OLED
+.local/share/color-schemes
+.config/panel-colorizer/presets
+.local/share/wallpapers/OLED-Black
+.local/share/wallpapers/WhiteSur
+.local/share/wallpapers/WhiteSur-dark
+.local/share/wallpapers/WhiteSur-light
+
+# Layout do painel/dock e dos widgets (revisar antes de publicar)
+.config/plasma-org.kde.plasma.desktop-appletsrc

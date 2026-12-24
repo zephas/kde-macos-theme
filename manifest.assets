@@ -1,0 +1,10 @@
+# Assets instalados (~340 MB). Só incluídos com --assets.
+# O recomendado é reinstallar via `./theme.sh deps` em vez de versionar isso.
+# GitHub: limite de 100 MB por arquivo e ~1 GB por repositório.
+
+.themes
+.icons
+.local/share/aurorae
+.local/share/icons
+.local/share/fonts
+.config/Kvantum/WhiteSur/WhiteSurDark.svg

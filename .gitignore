@@ -1,0 +1,17 @@
+# Upstream clonado por `./theme.sh deps` (~centenas de MB)
+.cache/
+
+# Backups criados por `./theme.sh apply` ficam no $HOME, mas proteja aqui por segurança
+*.bak
+*.bak.*
+*~
+
+# Arquivos de credenciais / segredos (nunca versionar)
+*.key
+*.pem
+*.p12
+.env
+.env.*
+.netrc
+*_token*
+*_secret*
